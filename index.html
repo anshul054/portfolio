@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshul | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.45);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-slate-100 antialiased overflow-x-hidden font-sans">
+
+    <canvas id="aurora-canvas" class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none"></canvas>
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">
+                ANSHUL
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#education" class="hover:text-cyan-400 transition-colors">Education & Certs</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="mailto:anshul.dh05@gmail.com" class="p-2 text-slate-400 hover:text-cyan-400 transition-colors" title="anshul.dh05@gmail.com">
+                    <i class="fa-regular fa-envelope text-lg"></i>
+                </a>
+                <a href="tel:+916280953356" class="p-2 text-slate-400 hover:text-cyan-400 transition-colors" title="+91 6280953356">
+                    <i class="fa-solid fa-phone text-lg"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="p-2 text-slate-400 hover:text-cyan-400 transition-colors" title="GitHub">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="p-2 text-slate-400 hover:text-cyan-400 transition-colors" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="min-h-screen flex items-center pt-24 px-6">
+        <div class="max-w-4xl mx-auto w-full">
+            <div class="glass-card p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-cyan-500/10 rounded-full blur-3xl"></div>
+
+                <div class="relative z-10 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                        <span>Open for Opportunities</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">
+                        Hi, I'm <span class="bg-gradient-to-r from-cyan-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">Anshul</span>
+                    </h1>
+                    
+                    <p class="text-xl md:text-2xl text-slate-300 font-medium leading-relaxed">
+                        Computer Science graduate with hands-on experience in MIS reporting, data analysis, and dashboard automation.
+                    </p>
+                    
+                    <p class="text-slate-400 max-w-2xl leading-relaxed">
+                        Skilled in Advanced Excel (Pivot Tables, complex formulas), SQL, and Power BI, with a track record of data extraction, validation, and automation that improved reporting accuracy and turnaround time. Adept at translating stakeholder requirements into clear, data-driven reporting solutions in Agile environments.
+                    </p>
+
+                    <div class="pt-4 flex flex-wrap gap-4 items-center">
+                        <a href="mailto:anshul.dh05@gmail.com" class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 text-white font-semibold shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/30 hover:scale-[1.02] transition-all">
+                            <i class="fa-regular fa-envelope mr-2"></i> Contact Me
+                        </a>
+                        <a href="#projects" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold border border-slate-700 hover:border-slate-600 transition-all">
+                            View Projects
+                        </a>
+                        <span class="text-sm text-slate-400 ml-2 font-mono"><i class="fa-solid fa-mobile-screen text-xs mr-1 text-slate-500"></i> +91-6280953356</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Technical Skills</h2>
+            <p class="text-slate-400 mt-2">Core toolsets and engineering capabilities from my American Express profile</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card p-6 rounded-2xl relative group hover:border-cyan-500/30 transition-all duration-300">
+                <div class="p-3 bg-cyan-500/10 rounded-xl w-fit text-cyan-400 mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-chart-line text-xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-slate-200 mb-3">MIS & Reporting</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Advanced MS Excel (Pivot Tables, VLOOKUP/XLOOKUP, complex formulas, macros), Automated Reporting, Scorecards & Dashboards, Data Validation & Quality Checks.
+                </p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl relative group hover:border-indigo-500/30 transition-all duration-300">
+                <div class="p-3 bg-indigo-500/10 rounded-xl w-fit text-indigo-400 mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-database text-xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-slate-200 mb-3">Database & Query</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    SQL, PostgreSQL, RDBMS architecture systems, Query Optimization pipelines, and low-latency Data Extraction workflows.
+                </p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl relative group hover:border-purple-500/30 transition-all duration-300">
+                <div class="p-3 bg-purple-500/10 rounded-xl w-fit text-purple-400 mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-chart-pie text-xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-slate-200 mb-3">BI & Visualization</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Power BI data modeling, Custom Data Visualizations, strategic dashboard planning, MS PowerPoint, and MS Word reporting frameworks.
+                </p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl relative group hover:border-emerald-500/30 transition-all duration-300">
+                <div class="p-3 bg-emerald-500/10 rounded-xl w-fit text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-code text-xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-slate-200 mb-3">Programming & Tools</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Python, JavaScript, TypeScript, Bash scripting. Experienced with REST APIs, LLM Integration patterns, Git/GitHub versioning, JIRA, and Postman API Testing.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Professional Experience</h2>
+            <p class="text-slate-400 mt-2">Internships and systems exposure</p>
+        </div>
+
+        <div class="relative border-l-2 border-slate-800 space-y-12 pl-6 md:pl-8">
+            <div class="relative">
+                <div class="absolute -left-[35px] md:-left-[43px] top-1.5 bg-[#0b0f19] p-1.5 rounded-full border-2 border-cyan-400 text-cyan-400">
+                    <i class="fa-solid fa-briefcase text-xs block"></i>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-lg">
+                    <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-200">Software Developer Intern</h3>
+                            <p class="text-sm text-cyan-400 font-medium">AdGlobal360 India Pvt. Ltd. (Hakuhodo International), Gurugram</p>
+                        </div>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-400 text-xs rounded-full font-medium">Sep 2024 – Oct 2024</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-400 list-disc pl-4">
+                        <li>Performed data extraction and validation from REST APIs and SQL databases, and built Python automation scripts to streamline recurring reporting, improving reliability and reducing manual effort.</li>
+                        <li>Optimized SQL queries to improve report accuracy and turnaround time, and collaborated with cross-functional stakeholders to translate business requirements into reporting solutions in an Agile environment.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="absolute -left-[35px] md:-left-[43px] top-1.5 bg-[#0b0f19] p-1.5 rounded-full border-2 border-indigo-500 text-indigo-400">
+                    <i class="fa-solid fa-vial-circle-check text-xs block"></i>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-lg">
+                    <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-200">Software Testing Intern</h3>
+                            <p class="text-sm text-indigo-400 font-medium">Hyaku Innovative Technologies, Jaipur</p>
+                        </div>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-400 text-xs rounded-full font-medium">Nov 2024 – Jan 2025</span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-400 list-disc pl-4">
+                        <li>Executed 150+ test cases across backend APIs, SQL databases, and application workflows, performing ad-hoc data analysis to validate data accuracy and consistency for reporting.</li>
+                        <li>Identified and tracked 100+ data/software defects using JIRA, applying root-cause analysis to resolve data quality issues at the source and ensure clean inputs for downstream reporting.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Featured Projects</h2>
+            <p class="text-slate-400 mt-2">End-to-end engineering pipelines and analytics architectures</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col hover:border-indigo-500/30 transition-all duration-300">
+                <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 bg-indigo-500/10 text-indigo-400 text-xs rounded-full font-semibold">SQL, Python, Power BI</span>
+                            <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors" title="View Source Ledger">
+                                <i class="fa-brands fa-github text-xl"></i>
+                            </a>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-200 mb-2">AML Transaction Monitoring & Compliance MIS Reporting</h3>
+                        <p class="text-sm text-slate-400 mb-6 leading-relaxed">
+                            Built an end-to-end AML compliance MIS pipeline: generated a 12,000+ transaction dataset and wrote 5 SQL rule-based queries (structuring, layering, dormant reactivation, high-risk corridor, velocity spike) to flag suspicious activity. 
+                            Implemented automated data validation checks (duplicate keys, missing values, referential integrity), achieving a 99.97% data quality score before publishing MIS reports.
+                            Designed an interactive compliance scorecard dashboard with KPI cards, trend charts, and a filterable flagged-transaction ledger, plus a Power BI-ready reporting layer with DAX measures.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">Data Validation</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">MIS Dashboarding</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">SQL Pipelines</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">DAX Measures</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col hover:border-purple-500/30 transition-all duration-300">
+                <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs rounded-full font-semibold">Python, Node.js, LLM</span>
+                            <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors" title="View Pipeline Source">
+                                <i class="fa-brands fa-github text-xl"></i>
+                            </a>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-200 mb-2">AI Code Reviewer</h3>
+                        <p class="text-sm text-slate-400 mb-6 leading-relaxed">
+                            Designed a data pipeline that pulls, structures, and analyzes GitHub pull request data via REST APIs, generating structured, consistent quality reports for reviewers.
+                            Automated recurring analysis and reporting workflows using LLM inference, reducing manual review effort and improving reporting consistency; deployed end-to-end on Vercel and Render platforms.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">Express Engine</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">Data Pipeline</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">LLM API Integration</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs text-slate-300 rounded font-mono">Cloud Deploy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-20 px-6 max-w-5xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-200 mb-8 border-b border-slate-800 pb-2">Education & Certifications</h2>
+                <div class="glass-card p-6 rounded-2xl shadow-lg relative overflow-hidden mb-8">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 text-4xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="mb-4">
+                        <span class="text-xs text-cyan-400 font-semibold tracking-wider uppercase">B.Tech in Computer Science and Engineering</span>
+                        <h3 class="text-lg font-bold text-slate-200 mt-1">Vellore Institute of Technology, Bhopal</h3>
+                    </div>
+                    <div class="flex justify-between items-center text-sm font-mono">
+                        <span class="text-slate-400">VIT Bhopal University</span>
+                        <span class="font-bold text-emerald-400 px-2 py-0.5 bg-emerald-500/10 rounded">CGPA: 8.84</span>
+                    </div>
+                </div>
+                
+                <h3 class="text-base font-bold text-slate-300 mb-4 tracking-wide uppercase"><i class="fa-solid fa-award text-cyan-400 mr-2"></i> Professional Certifications</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start space-x-3 text-sm text-slate-400">
+                        <span class="mt-1 text-cyan-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                        <span><strong>Microsoft Learn:</strong> Power BI Professional Development</span>
+                    </li>
+                    <li class="flex items-start space-x-3 text-sm text-slate-400">
+                        <span class="mt-1 text-cyan-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                        <span><strong>Deloitte Data Analytics:</strong> Virtual Experience Simulation (Forage)</span>
+                    </li>
+                    <li class="flex items-start space-x-3 text-sm text-slate-400">
+                        <span class="mt-1 text-cyan-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                        <span><strong>Google Cloud & Accenture:</strong> Generative AI Fundamentals</span>
+                    </li>
+                    <li class="flex items-start space-x-3 text-sm text-slate-400">
+                        <span class="mt-1 text-cyan-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                        <span><strong>Accenture Academy:</strong> AI Fundamentals Accreditation</span>
+                    </li>
+                    <li class="flex items-start space-x-3 text-sm text-slate-400">
+                        <span class="mt-1 text-cyan-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                        <span><strong>AlgoUniversity:</strong> Advanced Dynamic Programming Camp Intensive</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-slate-200 mb-8 border-b border-slate-800 pb-2">Key Achievements</h2>
+                <div class="space-y-6">
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 hover:border-cyan-500/20 transition-all">
+                        <div class="p-3 bg-cyan-500/10 text-cyan-400 rounded-xl">
+                            <i class="fa-solid fa-terminal text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-bold text-slate-200">Competitive Problem Solver</h3>
+                            <p class="text-sm text-slate-400 mt-1 leading-relaxed">
+                                Solved over 200+ advanced SQL queries and Data Structures / Algorithms problems on top core competitive coding environments.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 hover:border-indigo-500/20 transition-all">
+                        <div class="p-3 bg-indigo-500/10 text-indigo-400 rounded-xl">
+                            <i class="fa-solid fa-sitemap text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-bold text-slate-200">Event Lead & Stakeholder Management</h3>
+                            <p class="text-sm text-slate-400 mt-1 leading-relaxed">
+                                Commanded logistical configurations, vendor parameters, and active task forces for a massive college fest containing 1,200+ active participants.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-500">
+        <p>© 2026 Anshul. All rights reserved. Data Architecture Portfolio.</p>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('aurora-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        let mouse = { x: width / 2, y: height / 2, tx: width / 2, ty: height / 2 };
+        window.addEventListener('mousemove', (e) => {
+            mouse.tx = e.clientX;
+            mouse.ty = e.clientY;
+        });
+
+        class GradientBlob {
+            constructor(color, size, speed) {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.vx = (Math.random() - 0.5) * speed;
+                this.vy = (Math.random() - 0.5) * speed;
+                this.radius = size;
+                this.color = color;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < -this.radius || this.x > width + this.radius) this.vx *= -1;
+                if (this.y < -this.radius || this.y > height + this.radius) this.vy *= -1;
+            }
+
+            draw() {
+                let gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.radius);
+                gradient.addColorStop(0, this.color);
+                gradient.addColorStop(1, 'rgba(11, 15, 25, 0)');
+                
+                ctx.fillStyle = gradient;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        const blobs = [
+            new GradientBlob('rgba(147, 51, 234, 0.12)', 400, 0.8), 
+            new GradientBlob('rgba(59, 130, 246, 0.12)', 450, 0.6),  
+            new GradientBlob('rgba(6, 182, 212, 0.10)', 350, 1.0),   
+            new GradientBlob('rgba(236, 72, 153, 0.08)', 380, 0.5)   
+        ];
+
+        function animate() {
+            ctx.fillStyle = '#0b0f19';
+            ctx.fillRect(0, 0, width, height);
+
+            ctx.globalCompositeOperation = 'screen';
+
+            mouse.x += (mouse.tx - mouse.x) * 0.05;
+            mouse.y += (mouse.ty - mouse.y) * 0.05;
+
+            blobs.forEach(blob => {
+                blob.update();
+                blob.draw();
+            });
+
+            let cursorGlow = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 180);
+            cursorGlow.addColorStop(0, 'rgba(6, 182, 212, 0.08)');
+            cursorGlow.addColorStop(0.5, 'rgba(147, 51, 234, 0.04)');
+            cursorGlow.addColorStop(1, 'rgba(11, 15, 25, 0)');
+            
+            ctx.fillStyle = cursorGlow;
+            ctx.beginPath();
+            ctx.arc(mouse.x, mouse.y, 180, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.globalCompositeOperation = 'source-over';
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+    </script>
+</body>
+</html>
